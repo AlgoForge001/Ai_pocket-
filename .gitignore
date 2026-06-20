@@ -1,0 +1,45 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+web_modules/
+
+# Environment files (secret keys, API tokens)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Frontend Build output
+frontend/dist/
+frontend/out/
+
+# Local database caches / logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+.directory
+
+# Hardware / IDE files (VS Code, cursor, etc.)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# ESP32 Firmware / Arduino build outputs
+firmware/build/
+firmware/.pio/
+firmware/.vscode/
+
+# Local uploaded/recorded audio clips (do not commit recordings to Git)
+backend/uploads/audio/*
+!backend/uploads/audio/.gitkeep
